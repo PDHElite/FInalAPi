@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "uuid": "^7.0.3"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {},
   "description": "Crud lambda y dynamodb"
